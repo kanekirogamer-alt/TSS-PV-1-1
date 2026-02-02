@@ -150,7 +150,7 @@ export function Navbar() {
               {navLinks.map((link) => (
                 <button
                   key={link.href}
-                  onClick={() => handleNavClick(link.href, link.isRoute)}
+                  onClick={() => handleNavClick(link.href, link.isRoute, link.showToast)}
                   className="text-foreground font-medium py-2 hover:text-primary transition-colors text-left"
                 >
                   {link.label}
